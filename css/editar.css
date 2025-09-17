@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  background: #121212;
+  color: #eee;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column; /* empilha header, conteúdo e footer */
+  min-height: 100vh;      /* ocupa no mínimo a altura da tela */
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Área principal ocupa o espaço do meio */
+main {
+  flex: 1; /* ocupa todo o espaço disponível */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+}
+
+.form-container {
+  background: #1f1f1f;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1);
+  width: 350px;
+  text-align: center;
+  border: 1px solid #333;
+  margin-top: 5%;
+}
+
+.form-container h2 {
+  font-weight: 600;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  color: #f5a623; /* dourado fashion */
+  text-transform: uppercase;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+input, select {
+  width: 90%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1.5px solid #444;
+  background: #2a2a2a;
+  color: #eee;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #f5a623;
+  background: #333;
+}
+
+button {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f5a623;
+  color: #121212;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+button:hover {
+  background: #d18e12;
+}
+
+.message {
+  margin-top: 16px;
+  font-weight: 600;
+  font-size: 1rem;
+  min-height: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.header {
+    width: 100%;
+    padding: 0px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Faz o logo e os links ficarem em lados opostos */
+    background: #1A1A1A; /* Cor igual ao rodapé da imagem */
+    position: absolute;
+    top: 0;
+    left: 0;
+    max-width: 90%;
+}
+
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 45px;
+  height: auto;
+  margin-right: 12px;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  color: #f5a623;
+  font-weight: 200;
+}
+
+.header-nav a {
+  color: #f5a623; /* Mesma cor do título */
+  text-decoration: none;
+  margin-left: 65px; /* Pequeno espaçamento entre os links */
+  font-weight: normal; /* Fonte normal */
+}
+
+
+/* FOOTER */
+.footer {
+  background: #0c0c0c;
+  color: #ddd;
+  padding-top: 20px;
+  margin-top: 35px;
+  width: 100%;
+
+  padding-right: 5%;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 20px;
+  max-width: 85%;   /* limite de largura */
+  margin-left: auto;
+  margin-right: auto; /* centraliza */
+}
+.footer-left h3 {
+  font-size: 1.3rem;
+  color: #F9F9F9;
+  margin-bottom: 5px;
+}
+
+.footer-left p {
+  margin: 0 0 12px;
+  color: #F9F9F9;
+  font-size: 1.3rem;
+}
+
+/* Ícones com círculo branco */
+.social-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  margin-right: 10px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.social-icons a img {
+  width: 20px;
+  height: 20px;
+}
+
+.social-icons a:hover {
+  transform: scale(1.1);
+  opacity: 0.85;
+}
+
+/* Direita → dois links em cima, um embaixo */
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer-right .top-titles {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.footer-right a {
+  color: #ddd;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-right a:hover {
+  color: #f5a623;
+}
+
+/* Linha + texto */
+.footer-bottom hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin-bottom: 10px;
+}
+
+.footer-bottom p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* ============================= */
+/* 1980px e maiores (desktop full) */
+/* ============================= */
+@media (min-width: 1900px) {
+  body {
+    font-size: 18px;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: 120px auto 80px;
+  }
+
+  main h2 {
+    font-size: 3rem;
+  }
+
+  .form-container {
+    width: 400px;
+    padding: 40px 35px;
+    margin-top: 6%;
+  }
+
+  .header-nav a {
+    margin-left: 90px;
+  }
+}
+
+/* ============================= */
+/* 1360px (desktop médio/laptop) */
+/* ============================= */
+@media (max-width: 1360px) {
+  main {
+    max-width: 800px;
+    margin: 100px auto 60px;
+    padding: 0 15px;
+  }
+
+  main h2 {
+    font-size: 2.2rem;
+  }
+
+  .form-container {
+    width: 350px;
+    padding: 30px 25px;
+  }
+
+  .header-nav a {
+    margin-left: 50px;
+  }
+}
+
+/* ============================= */
+/* Mobile (320px até 768px) */
+/* ============================= */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  main {
+    margin: 80px 10px 40px;
+    padding: 0 10px;
+  }
+
+  main h2 {
+    font-size: 1.8rem;
+  }
+
+  .form-container {
+    width: 90%;
+    padding: 20px;
+    margin-top: 10%;
+  }
+
+  .header {
+    flex-direction: column;
+    padding: 15px 5%;
+    max-width: 100%;
+    position: relative;
+  }
+
+  .header-nav {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-nav a {
+    margin: 8px 0;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-right .top-titles {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

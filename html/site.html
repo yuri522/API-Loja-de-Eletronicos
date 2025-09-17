@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="icon" href="/img/Group-2.png">
+    <title>Cadastro de Produtos</title>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #4e54c8, #8f94fb);
+        color: #333;
+      }
+      .header {
+        background: #4e54c8;
+        color: #fff;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo-container {
+        display: flex;
+        align-items: center;
+      }
+      .logo {
+        width: 40px;
+        height: 40px;
+        margin-right: 0.5rem;
+      }
+      .site-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+      }
+      .header-nav a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 1.5rem;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+      .header-nav a:hover {
+        color: #ddd;
+      }
+      .form-container {
+        background: #fff;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        max-width: 500px;
+        margin: 2rem auto;
+        text-align: center;
+      }
+      .form-container h2 {
+        margin-bottom: 1.5rem;
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #4e54c8;
+      }
+      .form-group {
+        margin-bottom: 1.5rem;
+        text-align: left;
+      }
+      .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+        color: #555;
+      }
+      .form-group input,
+      .form-group select {
+        width: 100%;
+        padding: 0.8rem;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 1rem;
+        transition: border-color 0.3s;
+      }
+      .form-group input:focus,
+      .form-group select:focus {
+        border-color: #4e54c8;
+        outline: none;
+      }
+      .btn {
+        display: inline-block;
+        width: 100%;
+        padding: 0.8rem;
+        background: #4e54c8;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+      .btn:hover {
+        background: #3b3fc4;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-container">
+        <img src="/img/layer-MC1.png" alt="Logo Eletrônicos" class="logo" />
+        <h1 class="site-title">Cadastro de Produtos</h1>
+      </div>
+      <nav class="header-nav">
+        <a href="sobreNos.html">Sobre Nós</a>
+        <a href="/html/cadastro.html">Cadastro</a>
+        <a href="/html/listaPod.html">Produtos</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="form-container">
+        <h2>Cadastro de Produtos</h2>
+        <form id="productForm" enctype="multipart/form-data">
+          <div class="form-group">
+            <label for="nome">Nome do Produto:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite o nome do produto" required />
+          </div>
+          <div class="form-group">
+            <label for="preco">Preço:</label>
+            <input type="number" id="preco" name="preco" step="0.01" placeholder="Digite o preço" required />
+          </div>
+          <div class="form-group">
+            <label for="cor">Cor:</label>
+            <input type="text" id="cor" name="cor" placeholder="Ex: Preto, Branco" />
+          </div>
+          <div class="form-group">
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" name="quantidade" min="0" step="1" placeholder="Digite a quantidade" />
+          </div>
+          <div class="form-group">
+            <label for="imagem">Imagem do Produto:</label>
+            <input type="file" id="imagem" name="imagem" accept="image/*" />
+          </div>
+          <button type="submit" class="btn">Cadastrar Produto</button>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

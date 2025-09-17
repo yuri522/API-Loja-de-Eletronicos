@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    background: #121212;
+    color: #eee;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column; /* empilha header, conteúdo e footer */
+    min-height: 100vh;      /* ocupa no mínimo a altura da tela */
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Área principal ocupa o espaço do meio */
+.background-wrapper {
+  position: relative;
+  min-height: calc(100vh - 160px); /* ajusta para altura da tela menos header e footer */
+  padding-top: 100px;  /* dá espaço pro header */
+  padding-bottom: 60px; /* espaço para footer */
+}
+
+.background-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/img/pexels-pixel-krd-10352379.jpg") center/cover no-repeat;
+  opacity: 0.2; /* 20% de visibilidade */
+  z-index: 0;    /* atrás do conteúdo */
+}
+
+main {
+  position: relative;
+  z-index: 1; /* acima da imagem de fundo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+main h2 {
+  text-align: center;
+  color: #8f94fb;
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+main p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+main strong {
+  color: #fff;
+}
+
+/* Optional: um box com sombra e bordas arredondadas para destacar o texto */
+.content-box {
+  background: #1f1f1f;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(245, 166, 35, 0.15);
+}
+
+.form-container {
+  position: relative;
+  z-index: 1; /* fica acima do fundo */
+  background: #fff; /* leve transparência */
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 350px;
+  text-align: center;
+  border: 1px solid #333;
+  margin-top: 6%;
+  margin-bottom: 6%;
+}
+
+.form-container h2 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    color: #8f94fb; /* dourado fashion */
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+input, select {
+    width: 90%;
+    padding: 12px 14px;
+    border-radius: 8px;
+
+    border: 1px solid #b3b3b3;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #f5a623;
+    background: #333;
+}
+
+button {
+    width: 100%;
+    padding: 14px 0;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #8f94fb;
+    color: #121212;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+button:hover {
+    background: #d18e12;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #f5a623;
+    border: 2px solid #f5a623;
+    margin-top: 18px;
+    font-weight: 600;
+}
+
+.btn-secondary:hover {
+    background: #f5a623;
+    color: #121212;
+}
+
+.message {
+    margin-top: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    min-height: 1.2rem;
+    letter-spacing: 0.5px;
+}
+.header {
+    width: 100%;       /* cobre toda a tela */
+    padding: 0 7%;     /* mantém o espaçamento interno */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #4e54c8;
+    position: relative; /* ou fixed se quiser que fique sempre no topo */
+    z-index: 10;        /* garante que fique acima do fundo */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 45px;
+    height: auto;
+    margin-right: 12px;
+}
+
+.site-title {
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 200;
+}
+
+.header-nav a {
+    color: #f5a623; /* Mesma cor do título */
+    text-decoration: none;
+    margin-left: 65px; /* Pequeno espaçamento entre os links */
+    font-weight: normal; /* Fonte normal */
+}
+
+
+  /* FOOTER */
+  .footer {
+    background: #4e54c8;
+    color: #ddd;
+   
+   
+    width: 100%;
+  
+    padding-right: 5%;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 20px;
+    max-width: 85%;   /* limite de largura */
+    margin-left: auto;
+    margin-right: auto; /* centraliza */
+  }
+  .footer-left h3 {
+    font-size: 1.3rem;
+    color: #F9F9F9;
+    margin-bottom: 5px;
+  }
+  
+  .footer-left p {
+    margin: 0 0 12px;
+    color: #F9F9F9;
+    font-size: 1.3rem;
+  }
+  
+  /* Ícones com círculo branco */
+  .social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    margin-right: 10px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+  
+  .social-icons a img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .social-icons a:hover {
+    transform: scale(1.1);
+    opacity: 0.85;
+  }
+  
+  /* Direita → dois links em cima, um embaixo */
+  .footer-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .footer-right .top-titles {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+  }
+  
+  .footer-right a {
+    color: #ddd;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-right a:hover {
+    color: #f5a623;
+  }
+  
+  /* Linha + texto */
+  .footer-bottom hr {
+    border: none;
+    border-top: 1px solid #333;
+    margin-bottom: 10px;
+  }
+  
+  .footer-bottom p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+  }
+
+  @media (min-width: 1900px) {
+  body {
+    font-size: 18px; /* ajuste opcional para telas muito grandes */
+  }
+
+  .form-container {
+    width: 400px;
+    padding: 40px 35px;
+  }
+
+  main h2 {
+    font-size: 3rem;
+  }
+
+  .header-nav a {
+    margin-left: 80px;
+  }
+}
+
+/* ============================= */
+/* 1360px (desktop médio/laptop) */
+/* ============================= */
+@media (max-width: 1360px) {
+  .form-container {
+    width: 320px;
+    padding: 30px 25px;
+  }
+
+  main h2 {
+    font-size: 2.2rem;
+  }
+
+  .header-nav a {
+    margin-left: 45px;
+  }
+
+  .background-wrapper {
+    padding-top: 80px;
+    padding-bottom: 50px;
+  }
+}
+
+/* ============================= */
+/* Mobile (320px até 768px) */
+/* ============================= */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    padding: 15px 5%;
+  }
+
+  .header-nav {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-nav a {
+    margin: 8px 0;
+  }
+
+  .form-container {
+    width: 90%;
+    padding: 20px;
+    margin-top: 10%;
+    margin-bottom: 10%;
+  }
+
+  main h2 {
+    font-size: 1.8rem;
+  }
+
+  .content-box {
+    padding: 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-right .top-titles {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+  
